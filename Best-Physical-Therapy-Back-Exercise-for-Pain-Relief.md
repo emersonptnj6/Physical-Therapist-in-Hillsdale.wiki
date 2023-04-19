@@ -33,10 +33,13 @@ The type of injury and a person's exercise preferences will determine which acti
 **Our Location:**
 
 _**[Emerson Physical Therapy](https://www.emersonptnj.com/)**_
+
 45 Emerson Plaza East #102, Emerson, NJ 07630
 
 Phone / Fax : (201) 523-9778
+
 E: _**[info@emersonptnj.com](mailto:info@emersonptnj.com)**_
 
 Monday-Friday 8:00 am - 8:00 pm
+
 Saturday Call In For Availability!
